@@ -14,7 +14,7 @@ tags:
     relational database,
     sql tutorial,
   ]
-description: Learn about SQL FULL OUTER JOIN, how it works, syntax, examples,and when to use it for including all records from both tables.
+description:Learn about SQL FULL OUTER JOIN, how it works, syntax, examples,and when to use it for including all records from both tables.
 ---
 
 SQL **FULL OUTER JOIN** (also known as FULL JOIN) returns all records from both tables, regardless of whether there are matches in the other table. It combines the results of both LEFT JOIN and RIGHT JOIN, showing all records from both tables with NULL values where no matches exist.
